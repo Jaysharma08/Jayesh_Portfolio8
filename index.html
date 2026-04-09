@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jayesh Sharma | Portfolio</title>
+
+<style>
+
+/* RESET */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+/* BODY */
+body{
+font-family:'Segoe UI',sans-serif;
+background:#0b0f19;
+color:#e5e7eb;
+scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 80px;
+border-bottom:1px solid #1f2937;
+position:sticky;
+top:0;
+background:#0b0f19;
+z-index:1000;
+}
+
+nav h2{
+color:#38bdf8;
+}
+
+nav a{
+color:#9ca3af;
+margin-left:20px;
+text-decoration:none;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+/* HERO */
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:80px;
+flex-wrap:wrap;
+}
+
+.hero img{
+width:200px;
+border-radius:15px;
+border:2px solid #38bdf8;
+}
+
+.hero h1{
+font-size:45px;
+margin-bottom:10px;
+}
+
+.hero p{
+color:#9ca3af;
+margin-bottom:5px;
+}
+
+/* SECTION */
+.section{
+padding:60px;
+}
+
+h2{
+color:#38bdf8;
+margin-bottom:20px;
+}
+
+/* CARD */
+.card{
+background:#111827;
+padding:20px;
+border-radius:10px;
+margin-bottom:20px;
+border:1px solid #1f2937;
+transition:0.3s;
+cursor:pointer;
+}
+
+.card:hover{
+border-color:#38bdf8;
+transform:translateY(-5px);
+}
+
+/* GRID */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+/* BUTTON */
+.btn{
+display:inline-block;
+padding:10px 15px;
+background:#38bdf8;
+color:black;
+border-radius:5px;
+text-decoration:none;
+margin-top:10px;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#0ea5e9;
+}
+
+/* PROJECT IMAGE */
+.project img{
+width:100%;
+border-radius:10px;
+margin-top:10px;
+}
+
+/* MODAL */
+.modal{
+display:none;
+position:fixed;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.9);
+top:0;
+left:0;
+}
+
+.modal-content{
+background:#111827;
+margin:5% auto;
+padding:30px;
+width:70%;
+border-radius:10px;
+max-height:80vh;
+overflow-y:auto;
+}
+
+.close{
+float:right;
+cursor:pointer;
+font-size:22px;
+color:#fff;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:20px;
+border-top:1px solid #1f2937;
+color:#9ca3af;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+<h2>Jayesh</h2>
+<div>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#experience">Experience</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<div>
+<h1>Jayesh Sharma</h1>
+<p>Pre-Final Electronics & Communication Engineering Student (CGPA: 9.07)</p>
+<p>Building real-world engineering solutions</p>
+</div>
+
+<img src="https://raw.githubusercontent.com/Jaysharma08/My-image/main/image.png">
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+<h2>About Me</h2>
+<div class="card">
+I am a passionate Electronics and Communication Engineering student with strong hands-on experience in embedded systems, microprocessors, and AI-based projects. I have worked on real-world applications including automation systems, IoT solutions, and web-based platforms. I enjoy solving practical engineering problems using innovative and efficient approaches. My goal is to continuously enhance my technical skills and contribute to impactful engineering solutions.
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="section">
+<h2>Education</h2>
+
+<div class="card">
+B.Tech (ECE) | Government Engineering College Ajmer<br>
+CGPA: 9.07 (2023–2027)
+</div>
+
+<div class="card">
+Class XII – 78% | RBSE  | Shree Rameshwarm Vidhyapeeth Sr. Sec. School  | 2023
+</div>
+
+<div class="card">
+Class X – 87% | RBSE  | Shree Rameshwarm Vidhyapeeth Sr. Sec. School  | 2021
+</div>
+
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section">
+<h2>Experience</h2>
+
+<div class="card" onclick="openModal('toshniwal')">
+Internship – Toshniwal Industries (45 days)
+</div>
+
+<div class="card" onclick="openModal('hackathon')">
+Shankara Hackathon – RoadGuard AI (2 days)
+</div>
+
+<div class="card" onclick="openModal('training')">
+Basic Electronics & Electrical Training from ECA
+</div>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+<h2>Technical Skills</h2>
+
+<div class="grid">
+<div class="card">Python, C, C++</div>
+<div class="card">Embedded Systems & IoT</div>
+<div class="card">MATLAB, Multisim</div>
+<div class="card">Web Development</div>
+<div class="card">Data Structures</div>
+<div class="card">8085 Microprocessor</div>
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+<h2>Projects</h2>
+
+<div class="grid">
+
+<div class="card project">
+<h3>The High Classes</h3>
+<p>Coaching management system</p>
+<a href="https://thehighclasses.base44.app" target="_blank" class="btn">Open</a>
+</div>
+
+<div class="card project">
+<h3>Dr. Manoj Kumar Health Connect</h3>
+<p>Healthcare web application</p>
+<a href="https://lnkd.in/gFSDrGAs" target="_blank" class="btn">View</a>
+</div>
+
+<div class="card project" onclick="openModal('radar')">
+<h3>Radar Missile Launcher</h3>
+<p>Click for details</p>
+<img src="YOUR_RADAR_IMAGE_LINK">
+</div>
+
+<div class="card project" onclick="openModal('ai')">
+<h3>RoadGuard AI</h3>
+<p>Click for details</p>
+</div>
+
+<div class="card project" onclick="openModal('bot')">
+<h3>Telegram Bot</h3>
+<p>Click for details</p>
+</div>
+
+<div class="card project" onclick="openModal('irrigation')">
+<h3>Smart Irrigation</h3>
+<p>Click for details</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+<h2>Contact</h2>
+
+<div class="card">
+<p>Email: jayeshsharma.cs@gmail.com</p>
+<p>Phone: +91 9024646910</p>
+
+<a href="https://linkedin.com/in/jayesh-sharma-17379a29a/" target="_blank" class="btn">LinkedIn</a><br><br>
+<a href="https://github.com/JayeshSharma0811" target="_blank" class="btn">GitHub</a>
+</div>
+
+</section>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+<div class="modal-content">
+<span class="close" onclick="closeModal()">X</span>
+<div id="modalText"></div>
+</div>
+</div>
+
+<footer>
+<p>© 2026 Jayesh Sharma</p>
+</footer>
+
+<script>
+
+function openModal(type){
+
+let content="";
+
+if(type=="radar"){
+content="<h2>Radar Missile Launcher System</h2><p><b>Technology Used:</b> Developed using Arduino, Ultrasonic Sensor, Servo Motor, and Embedded C programming.<br><br><b>Working Mechanism:</b> The system uses an ultrasonic sensor to detect objects by sending and receiving sound waves. A servo motor continuously rotates (0°–180°) to scan the surroundings like a radar system.<br><br><b>Real-Time Detection:</b> Distance is calculated based on echo time, and objects are detected in real-time. The system displays angle and distance data, similar to a radar interface.<br><br><b>Processing Visualization:</b> Integrated with Processing software to create a graphical radar screen showing object position and movement dynamically.<br><br><b>Automation Logic:</b> Based on detected distance, the system can trigger actions like buzzer/LED or launching mechanism (prototype level).<br><br><b>Learning Outcome:</b> This project strengthened my understanding of embedded systems, sensor interfacing, real-time data processing, and hardware-software integration.</p>";
+}
+
+if(type=="ai"){
+content="<h2>RoadGuard AI – Pothole Detection System</h2><p><b>Technology Used:</b> Developed using Raspberry Pi, Python, and a camera module integrated with an AI-based object detection model.<br><br><b>Working Mechanism:</b> The system captures real-time road images through the camera and processes them using an AI model to detect potholes accurately.<br><br><b>Real-Time Detection:</b> It identifies road damage instantly and helps in early detection of potholes, improving road safety and maintenance efficiency.<br><br><b>Monitoring Dashboard:</b> A basic dashboard is designed to visualize and report detected potholes for better tracking and analysis.<br><br><b>Embedded + AI Integration:</b> Combines embedded systems with artificial intelligence, demonstrating practical implementation of smart monitoring solutions.<br><br><b>Real-World Impact:</b> Helps reduce accidents and supports smarter road maintenance systems by providing timely alerts and data.</p>";
+}
+
+if(type=="bot"){
+content="<h2>Telegram Food Ordering Bot</h2><p><b>Technology Used:</b> The bot is developed using Python and Telegram Bot API, which enables real-time communication between users and the system.<br><br><b>Working Mechanism:</b> The bot interacts with users through Telegram chat, allowing them to browse the food menu, place orders, and receive instant confirmations automatically.<br><br><b>Automation System:</b> It handles user input, processes orders, and generates responses without any manual intervention, making the system fully automated.<br><br><b>User Interaction:</b> Designed with a simple and user-friendly interface, making it easy for users to interact and place orders efficiently.<br><br><b>Backend Logic:</b> Implemented using Python scripts that manage menu handling, order processing, and response generation.<br><br><b>Practical Application:</b> Demonstrates real-world usage of chatbot automation in the food ordering industry, improving speed and efficiency.</p>";
+}
+
+if(type=="irrigation"){
+content="<h2>Smart Irrigation System</h2><p><b>Automatic Water Control:</b> The system automatically controls water supply based on real-time soil moisture levels, ensuring efficient irrigation without manual intervention.<br><br><b>Soil Moisture Monitoring:</b> A soil moisture sensor continuously measures soil conditions and helps decide when irrigation is required.<br><br><b>Water Conservation:</b> By supplying water only when needed, the system reduces wastage and promotes efficient use of water resources.<br><br><b>Microcontroller-Based System:</b> Built using Arduino, the system processes sensor data and controls the water pump accordingly.<br><br><b>Real-Time Decision Making:</b> The system responds instantly to changing soil conditions, improving crop health and growth.<br><br><b>Cost-Effective Solution:</b> Designed using low-cost components, making it practical and accessible for real-world agricultural use.</p>";
+}
+
+if(type=="toshniwal"){
+content="<h2>Toshniwal Internship</h2><p><b>Role & Work:</b> Completed 45 days of industrial training at Toshniwal Industries, where I actively worked on thermocouples and temperature measurement systems used in industrial environments.<br><br><b>Hands-on Experience:</b> Learned how to handle industrial instrumentation devices, studied sensor working, calibration techniques, and signal measurement methods.<br><br><b>Practical Exposure:</b> Observed real-time industrial operations including process control systems, quality testing, and maintenance of electronic equipment.<br><br><b>Skills Gained:</b> Developed understanding of industrial electronics, measurement systems, and practical implementation of electronic circuits in large-scale industries.</p>";
+}
+
+if(type=="hackathon"){
+content="<h2>Shankara Hackathon – RoadGuard AI</h2><p><b>Project Work:</b> Participated in a 3-day hackathon where I developed RoadGuard AI, an AI-based pothole detection system.<br><br><b>Implementation:</b> Used Raspberry Pi and a camera module to capture real-time road images and applied an object detection model to identify potholes.<br><br><b>Development:</b> Built a basic monitoring dashboard to display and report detected potholes for analysis.<br><br><b>Skills Gained:</b> Improved my knowledge in AI integration, embedded systems, real-time data processing, and teamwork under time constraints.</p>";
+}
+
+if(type=="training"){
+content="<h2>Basic Training – Government Engineering College Ajmer</h2><p><b>Core Learning:</b> Completed basic training in Electronics and Electrical Engineering focusing on fundamental concepts and practical applications.<br><br><b>Hands-on Work:</b> Performed experiments on basic circuits, electronic components, and measurement instruments like multimeter and power supply.<br><br><b>Practical Skills:</b> Learned circuit design, component identification, and basic troubleshooting techniques in electrical and electronic systems.<br><br><b>Outcome:</b> Strengthened my core engineering fundamentals and built a strong base for advanced subjects in electronics and communication.</p>";
+}
+
+document.getElementById("modalText").innerHTML=content;
+document.getElementById("modal").style.display="block";
+
+}
+
+function closeModal(){
+document.getElementById("modal").style.display="none";
+}
+
+</script>
+
+</body>
+</html>
